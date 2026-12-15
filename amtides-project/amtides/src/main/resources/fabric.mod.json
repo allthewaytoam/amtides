@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "amtides",
+	"version": "${version}",
+	"name": "Whispering Tides",
+	"description": "Mist, tides, whirlpools, firearms, throwing knife and the Black Suit armor.",
+	"authors": ["AM"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.am.tides.AmTides"],
+		"client": ["com.am.tides.client.AmTidesClient"]
+	},
+	"mixins": [
+		{ "config": "amtides.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

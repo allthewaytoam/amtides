@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "amtides:black_suit"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "amtides:black_suit"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "amtides:black_coat"
+   }
+  ]
+ }
+}

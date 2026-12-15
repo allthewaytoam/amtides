@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "com.am.tides.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["FogMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

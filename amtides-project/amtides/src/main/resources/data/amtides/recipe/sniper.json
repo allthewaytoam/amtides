@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "IIB",
+  "  S",
+  " S "
+ ],
+ "key": {
+  "I": "minecraft:iron_ingot",
+  "B": "minecraft:spyglass",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "amtides:sniper"
+ }
+}

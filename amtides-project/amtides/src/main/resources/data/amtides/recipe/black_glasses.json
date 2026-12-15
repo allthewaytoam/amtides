@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "BNB",
+  "N N"
+ ],
+ "key": {
+  "N": "minecraft:netherite_ingot",
+  "B": "minecraft:black_wool"
+ },
+ "result": {
+  "id": "amtides:black_glasses"
+ }
+}
